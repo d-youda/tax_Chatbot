@@ -1,4 +1,9 @@
 torch 
 torchvision
-transformer
+transformers
 accelerate
+sentence-transformers
+faiss-cpu
+pypdf
+python-docx
+tiktoken
